@@ -1,0 +1,19 @@
+{
+  "site": "ТИХО",
+  "currency": "RUB",
+  "categories": ["coffee", "tea", "dessert", "breakfast"],
+  "products": [
+    {"id":1,"name":"Капучино","category":"coffee","price":230,"description":"Эспрессо и нежная молочная пена","emoji":"☕","color":"cream","badge":"Хит","popular":1},
+    {"id":2,"name":"Латте ванильный","category":"coffee","price":280,"description":"Мягкий кофе с ноткой ванили","emoji":"🥛","color":"rose","badge":"Любимый","popular":2},
+    {"id":3,"name":"Флэт уайт","category":"coffee","price":260,"description":"Насыщенный эспрессо и молоко","emoji":"☕","color":"sand","badge":"","popular":5},
+    {"id":4,"name":"Раф карамельный","category":"coffee","price":320,"description":"Сливочный кофе с карамелью","emoji":"🍮","color":"peach","badge":"Новинка","popular":6},
+    {"id":5,"name":"Матча латте","category":"tea","price":290,"description":"Японская матча с молоком","emoji":"🍵","color":"sage","badge":"Хит","popular":3},
+    {"id":6,"name":"Чай жасминовый","category":"tea","price":190,"description":"Ароматный зелёный чай с жасмином","emoji":"🫖","color":"mint","badge":"","popular":9},
+    {"id":7,"name":"Какао с маршмеллоу","category":"tea","price":270,"description":"Густое какао и воздушные облачка","emoji":"🍫","color":"rose","badge":"","popular":7},
+    {"id":8,"name":"Круассан миндальный","category":"dessert","price":250,"description":"Хрустящие слои и миндальный крем","emoji":"🥐","color":"sand","badge":"Хит","popular":4},
+    {"id":9,"name":"Чизкейк ягодный","category":"dessert","price":340,"description":"Сливочный крем и спелые ягоды","emoji":"🍰","color":"rose","badge":"","popular":8},
+    {"id":10,"name":"Печенье шоколадное","category":"dessert","price":140,"description":"Тёплое печенье с кусочками шоколада","emoji":"🍪","color":"peach","badge":"","popular":11},
+    {"id":11,"name":"Авокадо-тост","category":"breakfast","price":390,"description":"Хрустящий хлеб, авокадо и зелень","emoji":"🥑","color":"sage","badge":"Новинка","popular":10},
+    {"id":12,"name":"Сырники со сметаной","category":"breakfast","price":350,"description":"Нежные сырники с ягодным соусом","emoji":"🥞","color":"cream","badge":"","popular":12}
+  ]
+}

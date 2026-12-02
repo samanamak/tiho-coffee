@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ТИХО — уютная кофейня с интерактивным меню, поиском напитков и десертов, избранным и корзиной.">
+  <meta name="theme-color" content="#183b34">
+  <title>ТИХО — кофейня и маленькие радости</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu">Перейти к меню</a>
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ТИХО — на главную"><span class="brand-mark" aria-hidden="true">✳</span> ТИХО<span class="brand-dot">.</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#benefits">Почему мы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="cart-trigger" id="openCart" type="button" aria-label="Открыть корзину">
+        <span aria-hidden="true">◫</span> Корзина <span id="cartCount" class="cart-count" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> Городская кофейня с характером</span>
+          <h1 id="heroTitle">Маленькие паузы.<br><em>Большой вкус.</em></h1>
+          <p>Кофе, который хочется пить неспешно. Десерты, с которыми день становится лучше. Выбирай настроение — остальное уже готово.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#menu">Смотреть меню <span aria-hidden="true">↗</span></a><a class="text-link" href="#about">Узнать о нас <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-proof"><span class="proof-avatars" aria-hidden="true">☕ ✦ ♡</span><span>12 авторских позиций<br><strong>и одна хорошая привычка</strong></span></div>
+        </div>
+        <div class="hero-visual" aria-label="Иллюстрация чашки кофе и зёрен">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="hero-blob blob-one"></div><div class="hero-blob blob-two"></div>
+          <div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div>
+          <div class="cup-art"><div class="cup-foam"><span>✿</span></div><div class="cup-handle"></div></div><div class="saucer"></div>
+          <span class="floating-tag tag-left">100% <small>уют</small></span><span class="floating-tag tag-right">fresh <small>daily</small></span>
+          <span class="visual-caption">ТОТ САМЫЙ КОФЕ <span>↘</span></span>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>01 / КОФЕЙНЯ ТИХО</span><span>СОЗДАНО ДЛЯ ТВОЕЙ ПАУЗЫ</span><span>ЛИСТАЙ ВНИЗ ↓</span></div>
+    </section>
+
+    <section id="about" class="intro-section" aria-labelledby="aboutTitle">
+      <div class="container intro-grid"><div><span class="eyebrow eyebrow-dark">КОГДА ХОЧЕТСЯ ВЫДОХНУТЬ</span><h2 id="aboutTitle">Вкусно. Просто.<br>По-настоящему.</h2></div><div class="intro-right"><p>«ТИХО» — маленькая кофейня для больших и маленьких моментов. Здесь всё про внимание к деталям: от свежего зерна до последней крошки круассана.</p><div class="intro-stats"><div><b>12</b><span>позиций в меню</span></div><div><b>4</b><span>категории</span></div><div><b>∞</b><span>поводов зайти</span></div></div></div></div>
+    </section>
+
+    <section id="menu" class="menu-section" aria-labelledby="menuTitle">
+      <div class="container">
+        <div class="section-top"><div><span class="eyebrow eyebrow-dark">ВЫБИРАЙ ПО НАСТРОЕНИЮ</span><h2 id="menuTitle">Наше меню<span class="accent-star"> ✳</span></h2></div><p>Знакомые вкусы и новые любимчики.<br>Каждый — повод остановиться.</p></div>
+        <div class="menu-toolbar">
+          <div id="filters" class="filters" role="group" aria-label="Фильтры меню">
+            <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">Всё меню</button>
+            <button type="button" class="filter-btn" data-category="coffee" aria-pressed="false">Кофе</button>
+            <button type="button" class="filter-btn" data-category="tea" aria-pressed="false">Чай</button>
+            <button type="button" class="filter-btn" data-category="dessert" aria-pressed="false">Десерты</button>
+            <button type="button" class="filter-btn" data-category="breakfast" aria-pressed="false">Завтраки</button>
+          </div>
+          <div class="toolbar-right"><label class="search-field"><span class="sr-only">Поиск по меню</span><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Найти что-то вкусное..." autocomplete="off"></label><label class="sort-field"><span class="sr-only">Сортировка меню</span><select id="sortSelect" aria-label="Сортировка меню"><option value="popular">Популярные</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select></label></div>
+        </div>
+        <div class="menu-meta"><span id="resultCount" aria-live="polite">Загрузка меню...</span><span class="menu-note">* демо-каталог для учебного проекта</span></div>
+        <div id="productGrid" class="product-grid" aria-live="polite" aria-label="Каталог товаров"></div>
+        <div id="emptyState" class="empty-state" hidden><span aria-hidden="true">◕</span><h3>Ничего не нашлось</h3><p>Попробуй другое название или категорию.</p><button class="button button-outline" id="resetFilters" type="button">Сбросить фильтры</button></div>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="Девиз кофейни"><div class="container quote-inner"><span aria-hidden="true">✳</span> ПАУЗА ТОЖЕ ЧАСТЬ ПЛАНА <span aria-hidden="true">✳</span> НЕ СПЕШИ, ВКУСНОЕ РЯДОМ <span aria-hidden="true">✳</span></div></section>
+    <section id="benefits" class="benefits-section" aria-labelledby="benefitsTitle"><div class="container"><div class="section-top"><div><span class="eyebrow eyebrow-dark">МАЛЕНЬКИЕ ДЕТАЛИ</span><h2 id="benefitsTitle">В чём наш секрет?</h2></div></div><div class="benefits-grid"><article class="benefit"><span aria-hidden="true">◉</span><h3>Свежие ингредиенты</h3><p>Отборное зерно и простые, понятные продукты в каждой позиции.</p></article><article class="benefit"><span aria-hidden="true">✳</span><h3>Ничего лишнего</h3><p>Продуманное меню, удобный выбор и спокойная атмосфера.</p></article><article class="benefit"><span aria-hidden="true">♡</span><h3>Приготовлено с заботой</h3><p>Напитки и десерты, к которым хочется возвращаться.</p></article></div></div></section>
+    <section id="contacts" class="contact-section"><div class="container contact-inner"><div><span class="eyebrow">НА СВЯЗИ</span><h2>До встречи<br><em>за чашкой кофе.</em></h2><p>Учебный демонстрационный проект. Заказы не обрабатываются и деньги не списываются.</p></div><div class="contact-card"><strong>ТИХО.</strong><p>Онлайн-меню · демонстрационный сайт</p><a href="#menu">Вернуться к меню ↗</a></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a href="#top" class="brand" aria-label="ТИХО — наверх">ТИХО<span class="brand-dot">.</span></a><p>© 2026 ТИХО. Учебный проект по тестированию ПО.</p><a href="#top">Наверх ↑</a></div></footer>
+
+  <div id="cartBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="cartDrawer" class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true" hidden>
+    <div class="drawer-top"><div><span class="eyebrow eyebrow-dark">ВАШ ВЫБОР</span><h2 id="cartTitle">Корзина</h2></div><button id="closeCart" class="icon-btn" type="button" aria-label="Закрыть корзину">✕</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="drawer-bottom"><div class="cart-total"><span>Итого</span><strong id="cartTotal">0 ₽</strong></div><button id="checkoutBtn" type="button" class="button button-primary checkout-btn">Оформить демо-заказ ↗</button><small>Без оплаты и передачи данных на сервер</small></div>
+  </aside>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
